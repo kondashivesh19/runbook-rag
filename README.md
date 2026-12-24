@@ -2,6 +2,8 @@
 
 [![Checks](https://github.com/kondashivesh19/runbook-rag/actions/workflows/checks.yml/badge.svg)](https://github.com/kondashivesh19/runbook-rag/actions/workflows/checks.yml)
 
+**Start here:** [evaluation results](examples/evaluation.json). Check citation quality, abstentions, and the documented false answer. The API returns an exact handbook excerpt with a citation.
+
 ## Overview
 
 A local handbook Q&A service that returns the best supporting passage with a Markdown citation. It combines word and character retrieval, checks whether the query is supported, and abstains on weak matches. The API runs against the included fictional handbook with no external service.

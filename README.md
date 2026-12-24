@@ -1,8 +1,26 @@
 # Runbook RAG
 
-A local support Q&A API that retrieves the best matching section of a fictional product handbook and returns its text with a citation. It uses an extractive answer layer so the response can be checked directly against the handbook. No external service is required.
+## Overview
 
-## Retrieval benchmark
+A local handbook Q&A service that returns the best supporting passage with a Markdown citation. It combines word and character retrieval, checks whether the query is supported, and abstains on weak matches. The API runs against the included fictional handbook with no external service.
+
+## Architecture
+
+```mermaid
+flowchart LR
+    A[Markdown handbook] --> B[Index sections by word and character features]
+    C[POST /ask] --> D[Rank sections by blended similarity]
+    B --> D
+    D --> E{Similarity and term coverage}
+    E -->|Pass| F[Return exact passage and citation]
+    E -->|Fail| G[Return insufficient evidence]
+```
+
+The index uses word one- and two-grams for contextual matches and character three- to five-grams for spelling variation. It combines their cosine scores, then applies a similarity threshold and a fuzzy query-term coverage check. When eligible, the API returns the winning passage verbatim and links to its Markdown section.
+
+The included failure is a question about an API that receives a citation about a manual workflow. Shared terminology can pass the evidence rule when the requested detail is absent. The score measures retrieval similarity and has no probabilistic interpretation.
+
+## Results
 
 The bundled benchmark contains 19 answerable and 8 unsupported questions, including short misspelled queries and unsupported requests that overlap existing topics.
 
@@ -15,11 +33,11 @@ The bundled benchmark contains 19 answerable and 8 unsupported questions, includ
 
 [Benchmark questions](examples/questions.json) · [Metrics and observed failure](examples/evaluation.json)
 
-## Design
+## Use and impact
 
-The index uses word one- and two-grams for contextual matches and character three- to five-grams for spelling variation. It combines their cosine scores, then applies a similarity threshold and a fuzzy query-term coverage check. When eligible, the API returns the winning passage verbatim and links to its Markdown section.
+A support team can use the service to look up procedures and open the cited section for verification. Character matching recovered **four typo-heavy questions** that the word-only index missed at rank one. The benchmark also records false answers on unsupported requests so coverage can be compared with answer quality.
 
-The included failure is a question about an API that receives a citation about a manual workflow. Shared terminology can pass the evidence rule when the requested detail is absent. The score measures retrieval similarity and has no probabilistic interpretation.
+The handbook has 15 fictional sections. One question about an API surfaced a manual procedure, illustrating where lexical evidence can be too permissive.
 
 ## Run the API
 

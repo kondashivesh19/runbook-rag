@@ -1,5 +1,7 @@
 # Runbook RAG
 
+[![Checks](https://github.com/kondashivesh19/runbook-rag/actions/workflows/checks.yml/badge.svg)](https://github.com/kondashivesh19/runbook-rag/actions/workflows/checks.yml)
+
 ## Overview
 
 A local handbook Q&A service that returns the best supporting passage with a Markdown citation. It combines word and character retrieval, checks whether the query is supported, and abstains on weak matches. The API runs against the included fictional handbook with no external service.
@@ -63,4 +65,4 @@ Open [the local interactive API reference](http://127.0.0.1:8000/docs) to try re
 
 ## Continuous integration
 
-The [GitHub Actions template](ci/checks.yml) runs Ruff, pytest, and the demo on Python 3.14. GitHub activates it when it is committed at `.github/workflows/checks.yml`.
+[GitHub Actions](https://github.com/kondashivesh19/runbook-rag/actions/workflows/checks.yml) installs dependencies, checks formatting and lint, runs the test suite, executes the demo, and uploads the resulting artifacts.

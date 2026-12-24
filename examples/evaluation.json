@@ -1,0 +1,23 @@
+{
+  "answerable": 19,
+  "unsupported": 8,
+  "word": {
+    "recall_at_1": 0.7895,
+    "recall_at_3": 0.7895,
+    "mrr_at_3": 0.7895
+  },
+  "hybrid": {
+    "recall_at_1": 1.0,
+    "recall_at_3": 1.0,
+    "mrr_at_3": 1.0
+  },
+  "correct_answer_or_abstain": 0.963,
+  "unsupported_abstention_rate": 0.875,
+  "failures": [
+    {
+      "question": "Where is the workspace project restore API?",
+      "expected": null,
+      "actual": "data.md#restore-a-deleted-project"
+    }
+  ]
+}

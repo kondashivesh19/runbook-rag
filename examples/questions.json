@@ -1,0 +1,110 @@
+[
+  [
+    "I see duplicte card charges after paying. What should I do?",
+    "billing.md#duplicate-card-charges"
+  ],
+  [
+    "How can I downlod a paid invoice PDF?",
+    "billing.md#download-an-invoice"
+  ],
+  [
+    "What is the refund window around monthly renewal?",
+    "billing.md#refund-window"
+  ],
+  [
+    "We are locked out of single sign-on. Who can request a bypass?",
+    "access.md#locked-out-of-single-sign-on"
+  ],
+  [
+    "How do I invite an outside guest collaborator?",
+    "access.md#invite-an-external-collaborator"
+  ],
+  [
+    "Can I recover a lost authenticator without recovery codes?",
+    "access.md#recover-a-lost-authenticator"
+  ],
+  [
+    "Where do I export project data and attachments?",
+    "data.md#export-project-data"
+  ],
+  [
+    "How many days can we restore a deleted project?",
+    "data.md#restore-a-deleted-project"
+  ],
+  [
+    "How do I remove an inactive guest's access?",
+    "data.md#remove-an-inactive-guest"
+  ],
+  [
+    "Can I rety a failed webhook delivery?",
+    "integrations.md#retry-failed-webhook-deliveries"
+  ],
+  [
+    "How do I rotate webhok signing secrets?",
+    "integrations.md#rotate-a-webhook-signing-secret"
+  ],
+  [
+    "How do we set up Slack notifications for a private channel?",
+    "integrations.md#set-up-a-slack-notification"
+  ],
+  [
+    "When does scheduled maintenence take place?",
+    "operations.md#scheduled-maintenance-window"
+  ],
+  [
+    "Where can I claim SLA credit and what is the deadline?",
+    "operations.md#sla-credit-claim"
+  ],
+  [
+    "How do I subscribe to incidents over RSS?",
+    "operations.md#track-and-subscribe-to-incidents"
+  ],
+  [
+    "How much renewable electricity does the office use?",
+    null
+  ],
+  [
+    "What is the recipe for mushroom risotto?",
+    null
+  ],
+  [
+    "What is the pricing for the enterprise subscription?",
+    null
+  ],
+  [
+    "Can I reschedule a medical appointment?",
+    null
+  ],
+  [
+    "Where is the API endpoint for creating a workspace?",
+    null
+  ],
+  [
+    "Which Slack pricing plan should I buy?",
+    null
+  ],
+  [
+    "What encryption algorithm protects export files?",
+    null
+  ],
+  [
+    "dwonload invioce",
+    "billing.md#download-an-invoice"
+  ],
+  [
+    "rotaet webhok seceret",
+    "integrations.md#rotate-a-webhook-signing-secret"
+  ],
+  [
+    "scheduld maintnence windwo",
+    "operations.md#scheduled-maintenance-window"
+  ],
+  [
+    "restroe delted projetc",
+    "data.md#restore-a-deleted-project"
+  ],
+  [
+    "Where is the workspace project restore API?",
+    null
+  ]
+]
